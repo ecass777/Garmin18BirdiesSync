@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g18sync"
+version = "0.1.0"
+description = "Sync Garmin golf rounds into an 18Birdies import queue"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "garminconnect>=0.2.28",
+]
+
+[project.scripts]
+g18sync = "g18sync.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
